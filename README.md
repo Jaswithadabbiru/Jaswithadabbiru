@@ -1,73 +1,96 @@
 <h1 align="center">Jaswitha Dabbiru</h1>
+
 <p align="center">
-Backend & Distributed Systems Enthusiast | Java • Spring Boot • Microservices
+  <strong>Software Engineering · Backend Systems · Applied AI</strong>
+</p>
+
+<p align="center">
+  <a href="https://jaswithaportfolio.vercel.app/">Portfolio</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/jaswitha-dabbiru-dvgr25rr19">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="mailto:jaswitha.dabbiru@gmail.com">Email</a>
 </p>
 
 ---
 
 ## About Me
 
-Computer Science undergraduate (2023–2027) focused on building reliable, scalable backend systems.  
+I'm a final-year Computer Science undergraduate graduating in 2027, interested in building reliable backend systems and AI-powered products.
 
-Interested in:
-- Distributed systems  
-- Financial infrastructure engineering  
-- Event-driven architectures  
-- High-availability backend services  
+I enjoy understanding how systems behave under failure, how data remains consistent across concurrent operations, and how AI can solve practical problems.
 
----
+- 🎓 B.Tech in Computer Science and Engineering · 2023–2027
+- ☁️ Microsoft Certified Azure AI Apps and Agents Developer Associate (AI-103)
+- 🔬 Exploring distributed systems, applied AI and machine learning
+- 💼 Open to Software Engineering and Applied AI internships and 2027 graduate roles
 
-## Technical Focus
+## Featured Projects
 
-- **Languages:** Java, C++, C, SQL, TypeScript, HTML, CSS,  
-- **Backend:** Spring Boot, REST APIs, JPA/Hibernate, Microservices
-- **Frameworks:** : React.js, Tailwind CSS, Django  
-- **Databases:** PostgreSQL, MySQL, Firebase  
-- **Testing & DevOps:** JUnit, Mockito, Git, GitHub Actions (CI/CD)  
-- **Concepts:** ACID Transactions, Idempotency, Optimistic Locking, Circuit Breaker, Application Resiliency  
+### [Payment Gateway](https://github.com/Jaswithadabbiru/payment-gateway)
 
----
+**Java 21 · Spring Boot · PostgreSQL · Resilience4j**
 
-## Selected Projects
+A payment processing backend focused on transaction integrity and fault tolerance.
 
-### High-Availability Payment Gateway
-Java • Spring Boot • PostgreSQL  
+- Designed transactional money transfers with idempotency controls.
+- Used optimistic locking to manage concurrent account updates.
+- Simulated external banking failures to explore service resilience.
+- Automated Maven test execution through GitHub Actions.
 
-- Built ACID-compliant transactional transfer service  
-- Implemented idempotency controls for duplicate request handling  
-- Designed layered REST architecture using JPA/Hibernate  
-- Integrated Resilience4j circuit breaker for fault tolerance  
-- Added JUnit/Mockito test coverage with CI/CD via GitHub Actions  
+### Voxence — AI Communication Coach
 
----
+**TypeScript · React · Firebase · Generative AI**
 
-### Voxence – AI Communication Coaching Platform
-React • TypeScript • Firebase  
+*Currently in development*
 
-- Developed full-stack platform with secure authentication  
-- Implemented real-time speech processing pipeline  
-- Integrated LLM-based feedback system  
+An AI-powered platform designed to help users improve spontaneous speaking and professional communication through structured practice.
 
----
+- Speech-based practice for interviews, presentations and discussions.
+- Personalized feedback on communication and response structure.
+- Privacy-conscious design focused on individual improvement.
+
+### [ShoppyGlobe Backend](https://github.com/Jaswithadabbiru/shoppyglobe-backend)
+
+**Node.js · Express.js · MongoDB · JWT**
+
+An e-commerce REST API supporting authenticated shopping experiences.
+
+- Implemented JWT-based authentication and protected routes.
+- Developed user-specific cart operations and product management.
+- Added input validation, stock checks and error handling.
+
+## Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | Java, C++, C, TypeScript, JavaScript, SQL |
+| **Backend** | Spring Boot, Express.js, Node.js, REST APIs, JPA, Hibernate |
+| **Frontend** | React, Tailwind CSS, HTML, CSS |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Firebase |
+| **AI & Cloud** | Microsoft Azure AI, Generative AI, LLM Integration |
+| **Testing & Development** | JUnit, Mockito, Maven, Git, GitHub Actions, Postman |
+| **Engineering Concepts** | ACID Transactions, Idempotency, Optimistic Locking, Circuit Breakers |
+
+## Certifications
+
+- **Microsoft Certified — Azure AI Apps and Agents Developer Associate (AI-103)**
+- Programming in Java — NPTEL, IIT Kharagpur
+- Database Management System — NPTEL
+- Full Stack Development — Internshala Trainings
 
 ## Open Source
 
-Contributor – GirlScript Summer of Code 2024  
+**GirlScript Summer of Code 2024** — Contributor
 
-Collaborated on open-source repositories and feature improvements.
-
----
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jaswithadabbiru&show_icons=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaswithadabbiru&layout=compact)
+Collaborated on open-source projects and contributed to feature improvements.
 
 ---
 
-## Connect
+<p align="center">
+  <strong>Interested in building reliable software and practical AI products.</strong>
+</p>
 
-Email: jaswitha.dabbiru@gmail.com  
-LinkedIn: https://www.linkedin.com/in/jaswitha-dabbiru-dvgr25rr19
-GitHub: https://github.com/Jaswithadabbiru  
-Portfolio:  https://jaswithaportfolio.vercel.app/
+<p align="center">
+  <a href="https://jaswithaportfolio.vercel.app/">Portfolio</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/jaswitha-dabbiru-dvgr25rr19">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="mailto:jaswitha.dabbiru@gmail.com">Get in touch</a>
+</p>
